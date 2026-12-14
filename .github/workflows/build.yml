@@ -19,12 +19,11 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Install Android SDK Build-Tools & Platform
         run: |
-          sdkmanager "build-tools;35.0.0" "platforms;android-35"
+          SDK_MGR=$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | tail -n 1)
+          yes | "$SDK_MGR" --licenses >/dev/null 2>&1 || true
+          "$SDK_MGR" "build-tools;35.0.0" "platforms;android-35"
 
       - name: Build & Sign CarLite.apk
         run: |
