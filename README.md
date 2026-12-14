@@ -2,6 +2,16 @@
 
 **Car Lite** is a ~34 KB, zero-dependency Android car launcher built in pure Java and XML for low-RAM aftermarket Android head units. Designed around Google's **Coolwalk / Android Automotive HMI** dark-mode principles, it keeps RAM overhead minimal while giving you a modern split-screen dashboard, live Bluetooth audio controls, customizable app tiles, and a floating mini-player over offline navigation.
 
+## Screenshots
+
+| Coolwalk Split Dashboard (1024×600) | Maps + Floating Mini-Player |
+|---|---|
+| ![Car Lite Dashboard](docs/screenshots/home-dashboard.png) | ![Maps + Music Mini-Player](docs/screenshots/maps-mini-player.png) |
+
+## Download
+
+Grab the ready-to-install **`CarLite.apk`** (~34 KB) from the **[Releases page](https://github.com/madhav669/car-lite/releases/latest)** — no Android SDK required.
+
 ---
 
 ## Key Features
